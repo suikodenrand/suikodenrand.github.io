@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Stars of Destiny quick start · Stars of Destiny Wiki</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img class="brand-emblem" src="stars-emblem.jpg" width="96" height="96" alt="">Stars of Destiny</a>
+    <nav aria-label="Site">
+      <a href="release-overview.html">News &amp; Releases</a>
+      <a href="wiki-home.html" aria-current="page">Wiki</a>
+      <a href="../install-current.html">Installation</a>
+    </nav>
+    <button type="button" class="search-trigger" id="open-search" aria-haspopup="dialog" aria-label="Search wiki"><span class="search-icon" aria-hidden="true">⌕</span><span class="search-caption">Search wiki</span><kbd aria-hidden="true">/</kbd></button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <button type="button" class="menu-toggle" aria-expanded="true" aria-controls="topic-nav" id="topics-button"><span aria-hidden="true">☰</span> Wiki contents</button>
+      <nav aria-label="Wiki topics" id="topic-nav">
+<div class="side-group"><p class="side-label">Getting started</p><ul>
+<li><a href="wiki-home.html">Wiki home</a></li>
+<li><a href="install.html">Install and update</a></li>
+<li><a href="modes.html">Games and modes</a></li>
+<li><a href="saves-and-presets.html">Seeds, presets and saves</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Campaigns</p><ul>
+<li><a href="shuffle.html">Play Shuffle</a></li>
+<li><a href="index.html">Seven Seals</a></li>
+<li><a href="travel.html">Travel and overworld</a></li>
+<li><a href="poptracker.html">PopTracker</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Reference</p><ul>
+<li><a href="settings.html">Launcher settings</a></li>
+<li><a href="difficulty.html">Difficulty</a></li>
+<li><a href="equipment.html">Equipment and shops</a></li>
+<li><a href="music-and-dialogue.html">Music and dialogue</a></li>
+<li><a href="help.html">Troubleshooting</a></li>
+<li><a href="print-quick-start.html" aria-current="page">Printable quick start</a></li>
+</ul></div>
+      </nav>
+    </div>
+  </aside>
+  <main id="content" tabindex="-1">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="wiki-home.html">Wiki</a><span aria-hidden="true">›</span><span>Reference</span><span aria-hidden="true">›</span><span aria-current="page">Stars of Destiny quick start</span></nav>
+    <div class="hero is-reference">
+      <div class="hero-copy">
+        <span class="game-label">Reference</span>
+        <h1>Stars of Destiny quick start</h1>
+
+      </div>
+      <img class="hero-mark" src="../assets/release-feature-logo.png" width="1024" height="1024" alt="">
+    </div>
+    <aside class="release-notice">This wiki covers the upcoming Seven Seals update. <a href="../install-current.html">Install the current public release, 0.14.6-r4</a>.</aside>
+
+    <article>
+<ol>
+<li>Close the game and launcher. Back up existing saves and their campaign settings.</li>
+<li>In Steam, use <strong>Manage → Browse local files</strong> to find the game folder.</li>
+<li>Run the full installer and select that folder. If using the mod-only ZIP, install the matching external BepInEx first and follow the included manual. <a href="install.html">Full installation instructions</a>.</li>
+<li>Open <strong>StarsOfDestiny.Launcher.exe</strong> next to the game EXE. Choose the game and mode. Shuffle plays the original story with a seeded cast. Seven Seals is an open-world Suikoden I campaign.</li>
+<li>Review your seed and settings, then choose <strong>Save &amp; launch game</strong>. Allow time for the first modded launch to finish.</li>
+<li>Choose the matching Suikoden title. Select <strong>New Game</strong> for a new seed or load an existing campaign through its matching launcher mode.</li>
+<li>To back up a randomized run, copy its whole <strong>Profile folder</strong>. Keep <strong>Save</strong> and <strong>BepInEx/config</strong> together. <a href="saves-and-presets.html">Save and preset guide</a>.</li>
+</ol>
+<p>For a missing save or installation issue, see <a href="help.html">Troubleshooting and support</a>.</p>
+
+    </article>
+  </main>
+
+</div>
+<dialog aria-labelledby="search-heading" id="search-dialog">
+  <div class="dialog-top"><h2 id="search-heading">Search wiki</h2><button type="button" class="close" id="close-search" aria-label="Close search">×</button></div>
+  <div class="search-body">
+    <input type="search" id="search-input" placeholder="Search pages and headings" aria-label="Search pages and headings" autofocus>
+    <div class="results" id="search-results"></div>
+    <p class="search-status" id="search-status" role="status"></p>
+  </div>
+</dialog>
+<script src="search-index.js" defer></script>
+<script src="wiki.js" defer></script>
+</body>
+</html>

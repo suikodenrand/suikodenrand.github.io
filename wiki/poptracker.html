@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>PopTracker for Seven Seals · Stars of Destiny Wiki</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img class="brand-emblem" src="stars-emblem.jpg" width="96" height="96" alt="">Stars of Destiny</a>
+    <nav aria-label="Site">
+      <a href="release-overview.html">News &amp; Releases</a>
+      <a href="wiki-home.html" aria-current="page">Wiki</a>
+      <a href="../install-current.html">Installation</a>
+    </nav>
+    <button type="button" class="search-trigger" id="open-search" aria-haspopup="dialog" aria-label="Search wiki"><span class="search-icon" aria-hidden="true">⌕</span><span class="search-caption">Search wiki</span><kbd aria-hidden="true">/</kbd></button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <button type="button" class="menu-toggle" aria-expanded="true" aria-controls="topic-nav" id="topics-button"><span aria-hidden="true">☰</span> Wiki contents</button>
+      <nav aria-label="Wiki topics" id="topic-nav">
+<div class="side-group"><p class="side-label">Getting started</p><ul>
+<li><a href="wiki-home.html">Wiki home</a></li>
+<li><a href="install.html">Install and update</a></li>
+<li><a href="modes.html">Games and modes</a></li>
+<li><a href="saves-and-presets.html">Seeds, presets and saves</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Campaigns</p><ul>
+<li><a href="shuffle.html">Play Shuffle</a></li>
+<li><a href="index.html">Seven Seals</a></li>
+<li><a href="travel.html">Travel and overworld</a></li>
+<li><a href="poptracker.html" aria-current="page">PopTracker</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Reference</p><ul>
+<li><a href="settings.html">Launcher settings</a></li>
+<li><a href="difficulty.html">Difficulty</a></li>
+<li><a href="equipment.html">Equipment and shops</a></li>
+<li><a href="music-and-dialogue.html">Music and dialogue</a></li>
+<li><a href="help.html">Troubleshooting</a></li>
+<li><a href="print-quick-start.html">Printable quick start</a></li>
+</ul></div>
+      </nav>
+    </div>
+  </aside>
+  <main id="content" tabindex="-1">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="wiki-home.html">Wiki</a><span aria-hidden="true">›</span><span>Campaigns</span><span aria-hidden="true">›</span><span aria-current="page">PopTracker for Seven Seals</span></nav>
+    <div class="hero is-reference">
+      <div class="hero-copy">
+        <span class="game-label">Campaigns</span>
+        <h1>PopTracker for Seven Seals</h1>
+
+      </div>
+      <img class="hero-mark" src="../assets/release-feature-logo.png" width="1024" height="1024" alt="">
+    </div>
+    <aside class="release-notice">This wiki covers the upcoming Seven Seals update. <a href="../install-current.html">Install the current public release, 0.14.6-r4</a>.</aside>
+
+    <article>
+<p>The launcher includes the Stars of Destiny pack. It tracks Seven Seals on Windows. Install <a href="https://github.com/black-sliver/PopTracker/releases">PopTracker</a> separately.</p>
+<ol>
+<li>Select Seven Seals and open <strong>Tracker</strong>. Choose <strong>Browse…</strong> to locate <strong>poptracker.exe</strong> if needed.</li>
+<li>Leave <strong>Send live progress to PopTracker</strong> checked. Choose <strong>Open tracker</strong>, or check <strong>Open PopTracker when I launch this mode</strong>.</li>
+<li>Start or load a campaign. Enable <strong>UAT</strong> in PopTracker. A green indicator means the tracker is connected. This runs locally and requires no account or Archipelago server.</li>
+</ol>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>View</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>World</td>
+<td>Travel items, seal progress and map checks</td>
+</tr>
+<tr>
+<td>Finale</td>
+<td>Soul Eater, guardians and final encounters</td>
+</tr>
+<tr>
+<td>Recruits</td>
+<td>Collectable fighters, starting companions and permanent losses</td>
+</tr>
+<tr>
+<td>F2</td>
+<td>Compact broadcast view</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Standard</strong> shows known check locations and their access conditions. Green means the listed conditions are met, a mixed marker means only some checks are available, red means a condition is missing and grey means complete. A marker describes campaign conditions. Check the actual entrance and any local requirements in-game.</p>
+<p><strong>Blind</strong> hides area markers until you visit during the current load. When you load a save, visit markers start over and collected progress matches the save. Choose Blind if you want to discover locations yourself.</p>
+<p>Pirates’ Fortress counts three separate offers, excluding fighters already recruited or in your starting party. Its guardian check clears on victory, whether or not it awards a seal. Starting companions count toward <strong>Recruited</strong>, while <strong>Found</strong> counts the other fighters. Tir is the leader and is excluded. A permanent loss stays collected and appears as a red X. A temporary KO does not clear or change a recruit check.</p>
+<p>You can mark checks manually while offline. Connecting restores the game’s progress and loading an earlier save can clear later checkmarks. Tracker actions do not change your game.</p>
+<p><a href="help.html#poptracker-stays-disconnected">Tracker connection help</a></p>
+
+    </article>
+  </main>
+
+</div>
+<dialog aria-labelledby="search-heading" id="search-dialog">
+  <div class="dialog-top"><h2 id="search-heading">Search wiki</h2><button type="button" class="close" id="close-search" aria-label="Close search">×</button></div>
+  <div class="search-body">
+    <input type="search" id="search-input" placeholder="Search pages and headings" aria-label="Search pages and headings" autofocus>
+    <div class="results" id="search-results"></div>
+    <p class="search-status" id="search-status" role="status"></p>
+  </div>
+</dialog>
+<script src="search-index.js" defer></script>
+<script src="wiki.js" defer></script>
+</body>
+</html>

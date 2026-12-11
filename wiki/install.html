@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Install and update · Stars of Destiny Wiki</title>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="../index.html"><img class="brand-emblem" src="stars-emblem.jpg" width="96" height="96" alt="">Stars of Destiny</a>
+    <nav aria-label="Site">
+      <a href="release-overview.html">News &amp; Releases</a>
+      <a href="wiki-home.html">Wiki</a>
+      <a href="../install-current.html" aria-current="page">Installation</a>
+    </nav>
+    <button type="button" class="search-trigger" id="open-search" aria-haspopup="dialog" aria-label="Search wiki"><span class="search-icon" aria-hidden="true">⌕</span><span class="search-caption">Search wiki</span><kbd aria-hidden="true">/</kbd></button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <button type="button" class="menu-toggle" aria-expanded="true" aria-controls="topic-nav" id="topics-button"><span aria-hidden="true">☰</span> Wiki contents</button>
+      <nav aria-label="Wiki topics" id="topic-nav">
+<div class="side-group"><p class="side-label">Getting started</p><ul>
+<li><a href="wiki-home.html">Wiki home</a></li>
+<li><a href="install.html" aria-current="page">Install and update</a></li>
+<li><a href="modes.html">Games and modes</a></li>
+<li><a href="saves-and-presets.html">Seeds, presets and saves</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Campaigns</p><ul>
+<li><a href="shuffle.html">Play Shuffle</a></li>
+<li><a href="index.html">Seven Seals</a></li>
+<li><a href="travel.html">Travel and overworld</a></li>
+<li><a href="poptracker.html">PopTracker</a></li>
+</ul></div>
+<div class="side-group"><p class="side-label">Reference</p><ul>
+<li><a href="settings.html">Launcher settings</a></li>
+<li><a href="difficulty.html">Difficulty</a></li>
+<li><a href="equipment.html">Equipment and shops</a></li>
+<li><a href="music-and-dialogue.html">Music and dialogue</a></li>
+<li><a href="help.html">Troubleshooting</a></li>
+<li><a href="print-quick-start.html">Printable quick start</a></li>
+</ul></div>
+      </nav>
+    </div>
+  </aside>
+  <main id="content" tabindex="-1">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="wiki-home.html">Wiki</a><span aria-hidden="true">›</span><span>Getting started</span><span aria-hidden="true">›</span><span aria-current="page">Install and update</span></nav>
+    <div class="hero is-reference">
+      <div class="hero-copy">
+        <span class="game-label">Getting started</span>
+        <h1>Install and update</h1>
+
+      </div>
+      <img class="hero-mark" src="../assets/release-feature-logo.png" width="1024" height="1024" alt="">
+    </div>
+    <aside class="release-notice">This wiki covers the upcoming Seven Seals update. <a href="../install-current.html">Install the current public release, 0.14.6-r4</a>.</aside>
+    <details class="inline-toc"><summary>On this page</summary><ul><li><a href="#full-installer">Full installer</a></li><li><a href="#mod-only-zip">Mod-only ZIP</a></li><li><a href="#update-repair-and-uninstall">Update, repair and uninstall</a></li></ul></details>
+    <article>
+<p>You need a legal Steam copy of <strong>Suikoden I &amp; II HD Remaster</strong> for Windows on a game build supported by the download. In Steam, select <strong>Manage → Browse local files</strong> to find the folder containing <strong>Suikoden I and II HD Remaster.exe</strong> and <strong>GameAssembly.dll</strong>.</p>
+<h2 id="full-installer">Full installer</h2>
+<ol>
+<li>Close the game and launcher. If you already play with mods, <a href="saves-and-presets.html#back-up-and-move-campaigns">back up your saves and settings together</a>.</li>
+<li>Get the full Windows installer from the release download page. Point setup at the game folder. The full installer includes BepInEx, the launcher, the mod and Suikoden Fix.</li>
+<li>Open <strong>Stars of Destiny</strong> from the Start menu or run <strong>StarsOfDestiny.Launcher.exe</strong> beside the game EXE. Choose your game and mode. For a new randomized campaign, set the seed and select <strong>Save &amp; launch game</strong>.</li>
+<li>Keep Steam and internet access available on the first modded launch. BepInEx prepares files for your game and the title screen can take several minutes to appear. Choose the same Suikoden title at the game menu and select <strong>New Game</strong>.</li>
+</ol>
+<h2 id="mod-only-zip">Mod-only ZIP</h2>
+<p>Install <strong>BepInEx 6 Unity IL2CPP for Windows x64, build 697 (5362580)</strong> into the game folder first. Keep a working installation of that same loader. Use the package’s <strong>REQUIREMENTS.txt</strong> for the official download. Then extract the mod-only ZIP into the game folder, with the launcher beside the game EXE. The launcher includes its Windows desktop runtime.</p>
+<p>For an upgrade, follow <strong>StarsOfDestiny Manual → MANUAL UPGRADE.txt</strong> in the ZIP. Extract to a separate folder first, keep your existing configuration and save bindings, and replace only the intended mod files. Keep a backup of replaced files and a record of additions. Manual copying does not create an installer restore point.</p>
+<h2 id="update-repair-and-uninstall">Update, repair and uninstall</h2>
+<p>Close the game and launcher, back up your campaign and run the current installer. Select the existing installation to <strong>Repair</strong> missing or damaged package files. Use <strong>Uninstall</strong> to remove package files and keep the settings option checked if you want to return to existing randomized campaigns later.</p>
+<p>If you need to undo an installer transaction, follow the bundled <strong>Restore.cmd</strong> instructions. It restores files from that transaction. For a manual upgrade, use your own backup. Neither procedure rewinds your campaign progress.</p>
+<p><a href="modes.html">Choose a mode</a> · <a href="help.html">Installation help</a> · <a href="print-quick-start.html">Printable quick start</a></p>
+
+    </article>
+  </main>
+  <aside class="toc"><nav class="toc-inner" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#full-installer" aria-current="location">Full installer</a></li><li><a href="#mod-only-zip">Mod-only ZIP</a></li><li><a href="#update-repair-and-uninstall">Update, repair and uninstall</a></li></ul></nav></aside>
+</div>
+<dialog aria-labelledby="search-heading" id="search-dialog">
+  <div class="dialog-top"><h2 id="search-heading">Search wiki</h2><button type="button" class="close" id="close-search" aria-label="Close search">×</button></div>
+  <div class="search-body">
+    <input type="search" id="search-input" placeholder="Search pages and headings" aria-label="Search pages and headings" autofocus>
+    <div class="results" id="search-results"></div>
+    <p class="search-status" id="search-status" role="status"></p>
+  </div>
+</dialog>
+<script src="search-index.js" defer></script>
+<script src="wiki.js" defer></script>
+</body>
+</html>

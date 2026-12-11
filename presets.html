@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stars of Destiny 0.14.6 presets</title>
+<link rel="icon" href="assets/title.jpg"><link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.mjs?v=0.14.6"></script>
+</head><body><header class="site-header"><div class="nav-inner">
+<a href="index.html" class="brand" aria-label="Stars of Destiny home"><img src="assets/stars-emblem.png" alt="" width="34" height="34"><span>STARS OF DESTINY<small>CHARACTER RANDOMIZER</small></span></a>
+<button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="index.html#download">Download</a><a href="#generate">Choose settings</a><a href="wiki/wiki-home.html">Wiki</a><a href="changelog.html">Patch notes</a></nav>
+<span class="version-badge"><span class="status-dot"></span>VERSION 0.14.6</span>
+<div class="header-actions">
+<a class="header-discord" href="https://discord.gg/NbjPpcG3Cb">Discord</a>
+<a class="header-coffee" href="https://ko-fi.com/agilen">Buy Agilen a coffee</a>
+</div>
+</div></header><main><section class="section-wrap generator-section" id="generate" aria-labelledby="generator-title">
+<div class="section-heading"><div><p class="eyebrow">PLAN YOUR NEXT ADVENTURE</p><h2 id="generator-title">Presets for Stars of Destiny 0.14.6</h2></div><p>Optional: prepare a settings preset to load in the launcher.</p></div>
+<div class="generator-layout"><form id="generator-form" class="generator-form">
+<div class="start-setting"><label class="field-label" for="game">Game</label><select id="game" name="game"><option value="GSD1">Suikoden I HD Remaster</option><option value="GSD2">Suikoden II HD Remaster</option></select></div>
+<label class="field-label" for="seed">Seed <span>Repeatable shuffle and random roster.</span></label>
+<div class="seed-row"><input id="seed" name="seed" type="text" value="first-adventure" maxlength="128" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="seed-help seed-error" required><button type="button" id="random-seed" class="icon-button" aria-label="Generate a random seed" title="Generate a random seed">⚄</button></div>
+<p id="seed-help" class="field-help">Enter 1–128 characters or roll a new seed.</p><p id="seed-error" class="field-error" role="alert" hidden></p>
+<fieldset class="mode-fieldset"><legend class="field-label">Character mode</legend>
+<label class="mode-option"><input type="radio" name="mode" value="Shuffle" checked><span><strong>Character shuffle</strong><small>Shuffle combat heroes one-to-one.</small></span></label>
+<label class="mode-option"><input type="radio" name="mode" value="FixedChosen"><span><strong>Fixed roster</strong><small id="fixed-mode-description">Choose five companions. Tir fills the sixth slot.</small></span></label>
+<label class="mode-option"><input type="radio" name="mode" value="FixedRandom"><span><strong>Random roster</strong><small id="random-mode-description">Your seed picks five companions alongside Tir.</small></span></label></fieldset>
+<fieldset id="companion-fieldset" class="companion-fieldset" aria-describedby="companion-help companion-error" hidden><legend class="field-label">Choose five companions</legend><p id="companion-help" class="field-help"></p><div id="companion-selects" class="companion-selects"></div><p id="companion-error" class="field-error" role="alert" hidden></p></fieldset>
+<label class="checkbox-row" id="include-tir-option"><input id="include-tir" name="includeTir" type="checkbox" aria-describedby="include-tir-help"><span><strong id="include-protagonist-label">Include Tir in the shuffle</strong><small id="include-tir-help"></small></span></label>
+<div class="start-setting"><label class="field-label" for="start-point">Start point</label><select id="start-point" name="startPoint" aria-describedby="start-help"></select><p id="start-help" class="field-help"></p></div>
+<div class="start-setting"><label class="field-label" for="joining-weapon-level">Joining weapon level</label><select id="joining-weapon-level" name="joiningWeaponLevel" aria-describedby="joining-weapon-help"></select><p id="joining-weapon-help" class="field-help"></p></div>
+<div class="start-setting"><label class="field-label" for="joining-equipment">Joining inventory &amp; equipment</label><select id="joining-equipment" name="joiningEquipment" aria-describedby="joining-equipment-help"></select><p id="joining-equipment-help" class="field-help">Default: the original role’s full starting inventory, including consumables. Incompatible equipment uses comparable gear the replacement can wear. Applied once; weapon levels stay separate. Requires randomizer 0.14.4 or newer. Existing campaigns retain their saved inventory policy.</p></div>
+<p id="formation-help" class="field-help" hidden></p>
+<div class="pool-setting"><span class="field-label">Outside the shuffle and companion pools</span><div class="chips" id="pool-exclusions"></div></div>
+<div class="form-bottom"><p>Load this JSON preset with the launcher’s <strong>Load settings…</strong> button, then choose <strong>Apply settings</strong> or <strong>Save &amp; launch game</strong>. Choose New Game in the selected game to use it.</p><p>Use the launcher for options outside this preset. This preset changes only the selected game’s options shown here.</p><a href="wiki/saves-and-presets.html">Existing saves keep their campaign →</a></div>
+<noscript><p>JavaScript is needed for preset generation. You can download the full installer from Downloads and configure everything in the launcher.</p></noscript>
+</form>
+<aside class="run-summary" aria-label="Settings summary"><div class="summary-label">✦ YOUR ADVENTURE</div><h3 id="summary-mode">Character Shuffle</h3><p id="summary-version" class="summary-version">Requires randomizer 0.14.4 or newer</p><dl><div><dt>Game</dt><dd id="summary-game">Suikoden I HD Remaster</dd></div><div><dt>Roster</dt><dd id="summary-pool">75 combat heroes</dd></div><div><dt>Start</dt><dd id="summary-start">Normal opening</dd></div><div><dt>Joining weapons</dt><dd id="summary-weapons"></dd></div><div><dt>Joining inventory</dt><dd id="summary-equipment"></dd></div></dl>
+<button class="button build-button" id="build-installer" type="submit" form="generator-form" disabled>Download settings preset ↓</button><button type="button" id="copy-seed" class="copy-link">Copy settings link ↗</button><p class="summary-footnote">JSON settings only. Download the full installer from Downloads.</p><p id="build-status" role="status" aria-live="polite" class="build-status"></p></aside></div>
+<div id="download-result" class="download-result" hidden><div><span class="success-icon" aria-hidden="true">✓</span><div><strong>Your settings preset is ready.</strong><p id="download-summary"></p><p>In the launcher: Load settings… → Apply settings → New Game.</p></div></div><div class="download-actions"><a class="button primary small" id="download-again" href="#">Download JSON</a><a href="install-current.html#full-installer">How to use the preset →</a></div></div>
+<details class="mapping-preview" id="mapping-preview"><summary><span>◈ <b id="preview-label">Reveal character mapping</b></span><span class="spoiler-label">SPOILERS ＋</span></summary><div class="mapping-content"><div class="mapping-tools"><div><h3 id="preview-title">Your cast, revealed.</h3><p id="preview-description"></p></div><div><label class="sr-only" for="hero-search">Search the mapping</label><input type="search" id="hero-search" placeholder="Find a hero…"><button type="button" class="secondary-button" id="download-spoiler">Download CSV</button></div></div><div class="table-scroll"><table><thead><tr><th id="preview-left-heading" scope="col">Original character</th><th id="preview-right-heading" scope="col">Replacement</th></tr></thead><tbody id="mapping-table"></tbody></table></div><p class="field-help" id="mapping-count"></p></div></details>
+</section></main><div id="toast" role="status" aria-live="polite" hidden></div></body></html>
