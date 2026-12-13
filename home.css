@@ -58,7 +58,10 @@
 .trailer-strip img{width:118px;height:auto;display:block;border-radius:5px}
 .trailer-strip h2{font-size:1.35rem;margin:0 0 4px}.trailer-strip p{margin:0 0 5px;color:var(--muted);font-size:.9rem}
 .archive-actions{display:flex;gap:7px 14px;flex-wrap:wrap;font-size:.84rem}
-.download-panel .download-actions{flex:0 1 auto;justify-content:flex-end}
+.download-panel .download-actions{flex:0 0 50%;justify-content:flex-end}
+.download-support{display:flex;gap:5px 16px;justify-content:inherit;flex-wrap:wrap;width:100%}
+@media(max-width:1080px){.download-panel{align-items:flex-start;flex-direction:column}.download-panel .download-actions{flex:0 1 auto;justify-content:flex-start}}
+@media(max-width:540px){.download-panel .download-actions,.download-panel .cta{width:100%}}
 .help-row{margin-top:14px}
 .site-secondary .secondary-main{padding:32px 22px 48px;max-width:950px;margin:auto}
 .site-secondary h1{font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.08;letter-spacing:-.035em}

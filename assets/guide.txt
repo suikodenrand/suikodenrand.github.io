@@ -1,11 +1,14 @@
-STARS OF DESTINY 1.0.1 QUICK START
+STARS OF DESTINY 1.0.2 QUICK START
 
-1. Close the game and launcher. Back up Save and BepInEx/config together.
+1. Close the game and launcher. Back up each campaign profile, including Save and BepInEx/config.
 2. In Steam, use Manage > Browse local files to find your game folder.
-3. Run the full Windows installer and select that folder. For the mod-only ZIP, use the matching external BepInEx and the manual in the ZIP.
+3. Run Windows Setup and select that folder. For a previous Setup installation choose Repair and keep your settings. The mod-only ZIP requires BepInEx Unity IL2CPP x64 build 697. The standalone launcher requires matching plugins and BepInEx installed separately.
 4. Open Stars of Destiny from the Start menu or run StarsOfDestiny.Launcher.exe beside the game EXE.
 5. Set your seed, choose Save & launch game, and select the matching Suikoden title. Start New Game for a new campaign.
 
 Steam is the default. Launch EXE lets you select the game executable. If Steam is not found, the regular launch button opens the same picker.
 
-Installation and downloads: https://suikodenrand.github.io/install-current.html
+Install 1.0.2 manually if you use an older launcher. After that, use Updates to check for newer releases.
+
+Installation and downloads
+https://suikodenrand.github.io/install-current.html

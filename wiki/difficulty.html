@@ -58,11 +58,19 @@
       </div>
       <img class="hero-mark" src="../assets/release-feature-logo.png" width="1024" height="1024" alt="">
     </div>
-    <aside class="release-notice">This wiki covers Stars of Destiny v1.0.1. <a href="../install-current.html">Install or update</a> · <a href="../install-0.14.6-r4.html">0.14.6-r4 setup</a></aside>
+    <aside class="release-notice">This wiki covers Stars of Destiny v1.0.2. <a href="../install-current.html">Install or update</a> · <a href="../install-0.14.6-r4.html">0.14.6-r4 setup</a></aside>
 
     <article>
-<p>Open <strong>Difficulty</strong> in either game’s Shuffle mode or in Suikoden I Seven Seals. Switch on <strong>Vary enemy levels and stats</strong>, <strong>Vary boss levels and stats</strong>, or both. These switches work independently of the encounter replacements, drop rolls and reward multipliers in <strong>Randomization</strong>. The selected rules apply to new campaigns, including Shuffle with Permanent Death.</p>
-<p>Choose <strong>Relaxed</strong> for gentler ranges, <strong>Standard (Default)</strong> to restore the starting ranges, or <strong>Challenge</strong> for tougher ranges. Presets adjust both sets of sliders and the adaptive switches. Set the two variation switches separately.</p>
+<p>Choose your settings before starting a new campaign. Existing campaigns keep their own rules. The game’s HD difficulty is a separate setting.</p>
+<h2 id="seven-seals">Seven Seals</h2>
+<p><strong>Original</strong> is the default. <strong>Hard</strong> and <strong>Expert</strong> increase HP, dexterity, protection, speed and luck. On Hard, bosses and guardians roll 108–118% of their adjusted stats. On Expert, they roll 120–130%.</p>
+<p>Ordinary enemies and palace guards keep the encounter’s level. Shuffled opponents bring their own strength and magic, so a late-game enemy can hit hard even near Gregminster. Change enemy and boss shuffling separately under <strong>Randomization</strong>.</p>
+<p>Party level uses the median level of your living fighters when battle starts, rounded down. Bosses start scaling above party level 60. Guardians draw their level from your party level to four above it, within 7–99. The seals you hold also affect their stats.</p>
+<p>Above party level 60, boss and guardian base HP can reach 30,000 on Original, 35,400 on Hard or 39,000 on Expert. Keep <strong>Suikoden Fix → Enemy HP</strong> at 1× to avoid its separate 32,767 HP limit.</p>
+<p><strong>Graduated XP ceiling</strong> starts on. It limits big early battle rewards from higher-level enemies. The limit rises after party level 20 and disappears at 30. Turn it off for normal per-fighter XP. Fortune and the selected multiplier apply afterward.</p>
+<h2 id="custom-and-shuffle">Custom and Shuffle</h2>
+<p>In Seven Seals, <strong>Custom</strong> opens the older presets, including <strong>Near Vanilla</strong>. Near Vanilla follows the region’s usual difficulty within your limits. Challenge keeps starting weapon levels unshuffled on new Seven Seals runs.</p>
+<p>Both Custom and Shuffle offer <strong>Relaxed</strong>, <strong>Standard</strong> and <strong>Challenge</strong>. Turn on <strong>Vary enemy levels and stats</strong> or <strong>Vary boss levels and stats</strong> to apply that group’s ranges. Fresh Shuffle campaigns start with both off. <strong>Advanced tuning</strong> shows the sliders without changing your values.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Reference table"><table>
 <thead>
 <tr>
@@ -71,7 +79,7 @@
 <th>Level range</th>
 <th>Stat range</th>
 <th>Adaptive level offsets</th>
-<th>Adaptive stat offsets</th>
+<th>Adaptive stats</th>
 </tr>
 </thead>
 <tbody>
@@ -81,7 +89,7 @@
 <td>1–99</td>
 <td>85–115%</td>
 <td>−6 to +6</td>
-<td>−15 to +15 pp</td>
+<td>85–115%</td>
 </tr>
 <tr>
 <td>Shuffle · bosses</td>
@@ -89,28 +97,27 @@
 <td>1–99</td>
 <td>90–115%</td>
 <td>−3 to +8</td>
-<td>−10 to +15 pp</td>
+<td>90–115%</td>
 </tr>
 <tr>
-<td>Seven Seals · ordinary enemies</td>
+<td>Custom · ordinary enemies</td>
 <td>On</td>
-<td>1–60</td>
-<td>65–135%</td>
-<td>−8 to +6</td>
-<td>−20 to +25 pp</td>
+<td>1–65</td>
+<td>85–125%</td>
+<td>0 to +2</td>
+<td>95–110%</td>
 </tr>
 <tr>
-<td>Seven Seals · bosses</td>
+<td>Custom · bosses</td>
 <td>On</td>
-<td>12–75</td>
-<td>75–150%</td>
-<td>−3 to +10</td>
-<td>−10 to +35 pp</td>
+<td>7–75</td>
+<td>85–140%</td>
+<td>0 to +4</td>
+<td>95–112%</td>
 </tr>
 </tbody>
 </table></div>
-<p>The level range sets the lowest and highest permitted result. Stat percentages scale HP and eligible stats. With <strong>Adapt enemies</strong> or <strong>Adapt bosses</strong> on, level offsets use the median level of living active fighters at the start of battle. Stat offsets are percentage points relative to 100%. Absolute bounds still apply.</p>
-<p>Shuffle uses the original encounter as its baseline. Forced battles and some scripted bosses keep their scripted difficulty. In Seven Seals, the boss settings also cover seal guardians and the final boss. Gregminster’s solo Furball stays at training strength.</p>
+<p>When adaptation is on, the offsets use your living party’s median level. For example, a range of 0 to +2 at party level 10 gives levels 10–12. The absolute limits still apply. In Shuffle, some scripted battles keep their original difficulty.</p>
 <p><a href="settings.html">Full settings reference</a></p>
 
     </article>

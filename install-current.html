@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Install 1.0.1 · Stars of Destiny</title>
+<title>Install 1.0.2 · Stars of Destiny</title>
 <link rel="icon" href="assets/stars-emblem.png">
 <link rel="stylesheet" href="wiki/theme.css">
 <link rel="stylesheet" href="home.css">
@@ -17,23 +17,28 @@
   </div>
 </header>
 <main id="main" class="secondary-main"><div class="hero is-reference">
-<div class="hero-copy"><span class="game-label">Current public release</span><h1>Install 1.0.1</h1></div>
+<div class="hero-copy"><span class="game-label">Windows · HD Remaster</span><h1>Install 1.0.2</h1></div>
 <img class="hero-mark" src="assets/release-feature-logo.png" width="1024" height="1024" alt="">
 </div>
 <article>
 <p>For a legal Windows Steam copy of <strong>Suikoden I &amp; II HD Remaster</strong>. In Steam, use <strong>Manage → Browse local files</strong> to find the game folder.</p>
+<p><a href="#full-installer">Windows Setup</a> · <a href="#mod-only-zip">Mod-only ZIP</a> · <a href="#standalone-launcher">Standalone launcher</a> · <a href="#update-repair-and-uninstall">Updates and repairs</a></p>
+<p><strong>Coming from 1.0.1 or earlier?</strong> Install 1.0.2 using the method you used before. Older launchers cannot fetch this update. A saved campaign keeps its rules. Start a new Seven Seals campaign to choose the new difficulty options.</p>
+<p>Close the game, launcher and editors. Back up each campaign’s entire profile folder, including <code>Save</code> and <code>BepInEx/config</code>. Keep any custom profiles, edited dialogue and external music in your backup too.</p>
 <h2 id="full-installer">Full installer</h2>
 <ol>
-<li>Close the game and launcher. Back up <code>Save</code> and <code>BepInEx/config</code> together if you have an existing campaign.</li>
-<li>Run the <a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.1/Stars-of-Destiny-1.0.1-Setup.exe">1.0.1 Windows installer</a> and select the folder containing <code>Suikoden I and II HD Remaster.exe</code> and <code>GameAssembly.dll</code>. The full installer includes BepInEx, Suikoden Fix and the launcher.</li>
+<li>Run the <a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.2/Stars-of-Destiny-1.0.2-Setup.exe">1.0.2 Windows installer</a> and select the folder containing <code>Suikoden I and II HD Remaster.exe</code> and <code>GameAssembly.dll</code>. Setup includes BepInEx, Suikoden Fix, the randomizer plugins and the launcher. For an existing Setup installation, choose <strong>Repair</strong> and keep your configuration.</li>
 <li>Open <strong>Stars of Destiny</strong> from the Start menu or run <code>StarsOfDestiny.Launcher.exe</code> beside the game EXE. Choose your game and mode, then set your seed.</li>
 <li>Choose <strong>Save &amp; launch game</strong>. Steam remains the default. Choose <strong>Launch EXE…</strong> to pick <strong>Suikoden I and II HD Remaster.exe</strong> from your game folder. If the launcher cannot find Steam, the main launch button opens the same picker. Allow time and internet access for the first modded launch. Select the matching game and start <strong>New Game</strong> for a new campaign.</li>
 </ol>
 <h2 id="mod-only-zip">Mod-only ZIP</h2>
-<p>The <a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.1/Stars-of-Destiny-1.0.1-Mod-Only-Windows.zip">mod-only ZIP</a> requires <a href="https://builds.bepinex.dev/projects/bepinex_be/697/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.697%2B5362580.zip">BepInEx 6 Unity IL2CPP for Windows x64, build 697</a> separately. Keep a working matching loader. For a fresh install, extract BepInEx into the game folder first, start the game once and close it. Read <strong>START HERE.txt</strong> in the ZIP for the mod copy, and use its <strong>MANUAL UPGRADE.txt</strong> if you already play with mods. Keep your existing settings. The new launcher EXE goes beside the game EXE.</p>
+<p>The <a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.2/Stars-of-Destiny-1.0.2-Mod-Only-Windows.zip">mod-only ZIP</a> requires <a href="https://builds.bepinex.dev/projects/bepinex_be/697/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.697%2B5362580.zip">BepInEx 6 Unity IL2CPP for Windows x64, build 697</a> separately. Keep a working matching loader. For a fresh install, extract BepInEx into the game folder first, start the game once and close it. Read <strong>START HERE.txt</strong> in the ZIP for the mod copy, and use its <strong>MANUAL UPGRADE.txt</strong> if you already play with mods. Keep your existing settings. The new launcher EXE goes beside the game EXE.</p>
+<h2 id="standalone-launcher">Standalone launcher for Nexus plugins</h2>
+<p>Use the <a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.2/Stars-of-Destiny-1.0.2-Launcher-Windows.zip">launcher-only ZIP</a> if you already have BepInEx and the matching 1.0.2 plugins installed separately. Update the plugins first. Extract the launcher and its accompanying files into the game folder next to the game EXE. This ZIP contains no plugins or loader. Setup and the mod-only ZIP already include the launcher.</p>
 <h2 id="update-repair-and-uninstall">Update, repair and uninstall</h2>
-<p>Close the game and launcher and back up the paired save and configuration folders. Run the installer again and choose <strong>Repair</strong> or <strong>Uninstall</strong> for the existing installation. Keep your configuration if you plan to return to the campaign. For installer recovery, use the included <code>Restore.cmd</code> and the transaction backup path printed by Setup. For a manual copy, use your own backup.</p>
-<p><a href="release/1.0.1/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="wiki/release-overview.html">1.0.1 release notes</a> · <a href="https://discord.gg/NbjPpcG3Cb">Discord support</a></p>
+<p>From 1.0.2 onward, open <strong>Updates</strong> to check GitHub for a later stable release. Clear <strong>Check GitHub daily</strong> to turn off background checks. When the launcher offers a verified package, review the release notes and backup options before continuing. The launcher asks before running Setup. For ZIP files, it opens the download folder so you can install the files yourself.</p>
+<p>For a Setup installation, run the installer again and choose <strong>Repair</strong> or <strong>Uninstall</strong> for the existing installation. Keep your configuration if you plan to return to the campaign. For installer recovery, use the included <code>Restore.cmd</code> and the transaction backup path printed by Setup. For a manual copy, use your own backup.</p>
+<p><a href="https://github.com/suikodenrand/suikodenrando/releases/download/v1.0.2/SHA256SUMS.txt">SHA-256 checksums</a> · <a href="wiki/release-overview.html">1.0.2 release notes</a> · <a href="https://discord.gg/NbjPpcG3Cb">Discord support</a></p>
 </article></main>
 </body>
 </html>
