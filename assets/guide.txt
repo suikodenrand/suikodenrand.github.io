@@ -1,4 +1,4 @@
-STARS OF DESTINY 1.0.3 QUICK START
+STARS OF DESTINY 1.0.4 QUICK START
 
 1. Close the game and launcher. Back up each campaign profile, including Save and BepInEx/config.
 2. In Steam, use Manage > Browse local files to find your game folder.
@@ -8,7 +8,7 @@ STARS OF DESTINY 1.0.3 QUICK START
 
 Steam is the default. Launch EXE lets you select the game executable. If Steam is not found, the regular launch button opens the same picker.
 
-On 1.0.2, use Updates in the launcher. On 1.0.1 or earlier, install 1.0.3 manually using the same type of package. If Setup stopped while copying files, retry with the new installer.
+On 1.0.2 or 1.0.3, use Updates in the launcher. On 1.0.1 or earlier, install 1.0.4 manually using the same type of package. If Setup stopped while copying files, retry with the new installer.
 
 Installation and downloads
 https://suikodenrand.github.io/install-current.html
