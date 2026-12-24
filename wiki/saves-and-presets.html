@@ -58,8 +58,8 @@
       </div>
       <img class="hero-mark" src="../assets/release-feature-logo.png" width="1024" height="1024" alt="">
     </div>
-    <aside class="release-notice">This wiki covers Stars of Destiny v1.0.4. <a href="../install-current.html">Install or update</a> · <a href="../install-0.14.6-r4.html">0.14.6-r4 setup</a></aside>
-    <details class="inline-toc"><summary>On this page</summary><ul><li><a href="#start-and-share-a-seed">Start and share a seed</a></li><li><a href="#existing-campaigns">Existing campaigns</a></li><li><a href="#back-up-and-move-campaigns">Back up and move campaigns</a></li></ul></details>
+    <aside class="release-notice">This wiki covers Stars of Destiny v1.1.0. <a href="../install-current.html">Install or update</a> · <a href="../install-0.14.6-r4.html">0.14.6-r4 setup</a></aside>
+    <details class="inline-toc"><summary>On this page</summary><ul><li><a href="#start-and-share-a-seed">Start and share a seed</a></li><li><a href="#existing-campaigns">Existing campaigns</a></li><li><a href="#rebuild-save">Apply a Shuffle preset and seed to an existing save</a></li><li><a href="#back-up-and-move-campaigns">Back up and move campaigns</a></li></ul></details>
     <article>
 <h2 id="start-and-share-a-seed">Start and share a seed</h2>
 <ol>
@@ -69,8 +69,17 @@
 </ol>
 <p>Share the game, mode, release and settings together with the seed. Use <strong>Save settings…</strong> to export a preset and <strong>Load settings…</strong> to import one. Review imported settings in the matching game and mode, then apply them before starting. A preset stores choices for play and does not include a save or your progress.</p>
 <h2 id="existing-campaigns">Existing campaigns</h2>
-<p>Loading a campaign restores its bound seed, roster and campaign rules. Changing the launcher seed, difficulty or <strong>Shuffle treasure chests</strong> sets up future campaigns. Opened chests, earned gear and recorded losses stay with the save. If you want a different set of rules, use <strong>New Game</strong> and a separate save slot. New Game may replace the current autosave.</p>
+<p>Loading a campaign restores its bound seed, roster and campaign rules. Changing the launcher settings alone leaves that save untouched. Start a new campaign or try new settings on a copy. New Game may replace the current autosave.</p>
 <p>The <strong>Save bindings</strong> tool opens in the selected randomized profile. Use it to inspect a save’s associations. If you are moving or recovering a save, back up the complete profile before using any conversion option. Moving only the game save can leave it without its matching campaign rules.</p>
+<h2 id="rebuild-save">Apply a Shuffle preset and seed to an existing save</h2>
+<p>Open <strong>Presets</strong> to choose a built-in setup or save your own. For example, <strong>Characters only</strong> keeps the original enemies and rewards.</p>
+<ol>
+<li>Back up your saves, campaign files and settings together. If the extra protagonist rune slot is occupied, remove the extra rune at a Rune Master and save again.</li>
+<li>Select the game, open <strong>Save bindings → Import / rebuild save…</strong> and choose the source save.</li>
+<li>Pick a preset and seed, then preview the changes. Rebuilding stats can replace previous growth rolls and stat-stone bonuses.</li>
+<li>Choose a <strong>different manual slot</strong> for the new campaign. Keep the original. Your copy keeps story progress, levels, XP, items and equipment.</li>
+</ol>
+<p>To check what an existing campaign assigned, generate its spoiler report from the save. A new report based only on the same seed may use different settings.</p>
 <h2 id="back-up-and-move-campaigns">Back up and move campaigns</h2>
 <p>Close the game and launcher. Open the selected mode’s <strong>Profile folder</strong> and copy it to another location. Keep <strong>Save</strong> and <strong>BepInEx/config</strong> together, including bindings and campaign files. Repeat for each randomized profile and for the ordinary Steam saves if you play Plugins Only or Vanilla. Treat randomized profiles as local saves when moving between computers.</p>
 <p>The launcher can bring recognized older campaigns into matching profiles. It leaves the source copies in place. If a run is missing, check the game, mode and original folder before importing or starting a replacement run.</p>
@@ -81,7 +90,7 @@
 
     </article>
   </main>
-  <aside class="toc"><nav class="toc-inner" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#start-and-share-a-seed" aria-current="location">Start and share a seed</a></li><li><a href="#existing-campaigns">Existing campaigns</a></li><li><a href="#back-up-and-move-campaigns">Back up and move campaigns</a></li></ul></nav></aside>
+  <aside class="toc"><nav class="toc-inner" aria-label="On this page"><p class="toc-title">On this page</p><ul><li><a href="#start-and-share-a-seed" aria-current="location">Start and share a seed</a></li><li><a href="#existing-campaigns">Existing campaigns</a></li><li><a href="#rebuild-save">Apply a Shuffle preset and seed to an existing save</a></li><li><a href="#back-up-and-move-campaigns">Back up and move campaigns</a></li></ul></nav></aside>
 </div>
 <dialog aria-labelledby="search-heading" id="search-dialog">
   <div class="dialog-top"><h2 id="search-heading">Search wiki</h2><button type="button" class="close" id="close-search" aria-label="Close search">×</button></div>
