@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Stars of Destiny · Suikoden I &amp; II Randomizer</title>
-<meta name="description" content="News, downloads and guides for Stars of Destiny, the Suikoden I &amp; II HD Remaster randomizer.">
+<meta name="description" content="Play Suikoden I &amp; II HD Remaster as a different protagonist. Stars of Destiny v1.1.0 brings your shuffled cast to life with dynamic movement and story animations.">
 <meta name="theme-color" content="#021031">
 <link rel="icon" href="assets/title.jpg" type="image/jpeg">
 <link rel="stylesheet" href="wiki/theme.css">
@@ -21,6 +21,7 @@
       <a href="wiki/wiki-home.html">Wiki</a>
       <a class="header-community" href="https://discord.gg/NbjPpcG3Cb">Discord</a>
       <a class="header-community" href="https://ko-fi.com/agilen">Ko-fi</a>
+      <a href="#contact">Contact</a>
       <a class="header-download" href="#download">Downloads</a>
     </nav>
   </div>
@@ -33,12 +34,13 @@
     </div>
     <article class="release-feature">
       <div class="feature-copy">
-        <p class="edition">v1.1.0 · HD Remaster</p>
-        <h2>Shuffle your save</h2>
-        <p class="feature-description">Keep your story progress and try a new cast. Apply a Shuffle preset and seed to a copy of your save in either game. Already playing? Open Updates in the launcher.</p>
+        <p class="edition">v1.1.0 · Suikoden I &amp; II</p>
+        <h2>Shuffle your protagonist</h2>
+        <p class="feature-description">Play through Suikoden I and II as a different hero. Your seed decides who you control on the field and in battle.</p>
+        <p class="feature-description">The <strong>new dynamic animation system</strong> follows your shuffled cast as they run, move diagonally and act out story scenes.</p>
         <div class="feature-actions">
           <a class="cta cta-gold" href="#download">Download v1.1.0 <span aria-hidden="true">→</span></a>
-          <a class="cta cta-outline" href="wiki/wiki-home.html">Browse the wiki <span aria-hidden="true">↗</span></a>
+          <a class="cta cta-outline" href="wiki/shuffle.html#protagonist">How to play <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <div class="feature-art" aria-hidden="true">
@@ -53,16 +55,16 @@
         <a href="wiki/difficulty.html#variant-abilities">Explore Variant Abilities <span aria-hidden="true">→</span></a>
       </article>
       <article class="story">
-        <p class="edition">Shuffle Animations 0.4.2</p>
-        <h2>Your cast in motion</h2>
-        <p>See your replacement heroes run, move diagonally and appear in story scenes. Both full downloads include Shuffle Animations.</p>
-        <a href="wiki/shuffle.html#shuffled-heroes">Choose your heroes <span aria-hidden="true">→</span></a>
+        <p class="edition">Save bindings</p>
+        <h2>Keep your progress</h2>
+        <p>Try a new protagonist halfway through the story. Apply a preset and seed to a copy in a different manual slot.</p>
+        <a href="wiki/saves-and-presets.html#rebuild-save">Rebuild a copy <span aria-hidden="true">→</span></a>
       </article>
       <article class="story changelog-card">
-        <p class="edition">Update notes</p>
-        <h2>Player changelog</h2>
-        <p>Explore protagonist stats, rune slots, shuffled Unite attacks and the new Hard and Expert settings for both games.</p>
-        <a href="wiki/player-changelog.html">Read the changelog <span aria-hidden="true">→</span></a>
+        <p class="edition">Shuffle Animations 0.4.2</p>
+        <h2>Your cast in motion</h2>
+        <p>Watch your shuffled heroes fall, lie down and get back up in supported story scenes. Both full downloads include Shuffle Animations.</p>
+        <a href="wiki/player-changelog.html">See what’s new <span aria-hidden="true">→</span></a>
       </article>
     </div>
   </section>
@@ -120,11 +122,32 @@
     <div><h3>Need help?</h3><p>Find installation, upgrade and save help in the wiki.</p></div>
     <a href="wiki/help.html">Troubleshooting <span aria-hidden="true">→</span></a>
   </section>
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="contact-intro">
+      <p class="edition">Get in touch</p>
+      <h2 id="contact-title">Contact Stars of Destiny</h2>
+      <p>Have a question or want to share a favorite shuffle? Write to <a id="contact-address" href="mailto:starsofdestiny@ga-servers.com">starsofdestiny@ga-servers.com</a>.</p>
+      <p>For public discussion, <a href="https://discord.gg/NbjPpcG3Cb">join Discord</a>. You can also <a href="https://github.com/suikodenrand/suikodenrando/issues/new?template=bug-report.yml">report a bug</a> or <a href="https://github.com/suikodenrand/suikodenrando/discussions/categories/ideas">suggest a feature</a> on GitHub.</p>
+    </div>
+    <form id="contact-form" hidden>
+      <label for="subject">Subject</label>
+      <input id="subject" required maxlength="90" placeholder="Question about a Shuffle save">
+      <label for="message">Message</label>
+      <textarea id="message" required rows="5" maxlength="4000" placeholder="Which game are you playing? How can we help?"></textarea>
+      <p id="mail-help">Review and send the draft in your email app. For webmail, copy your message and paste it into a new email.</p>
+      <div class="feature-actions">
+        <button class="cta cta-gold" type="submit" aria-describedby="mail-help">Open email draft <span aria-hidden="true">↗</span></button>
+        <button class="cta cta-outline" type="button" id="copy-message">Copy message</button>
+      </div>
+      <p class="mail-status" role="status" id="mail-status"></p>
+    </form>
+  </section>
 </main>
 <footer class="home-footer">
   <div class="home-shell footer-inner">
     <p>Stars of Destiny · Unofficial fan project</p>
     <nav aria-label="Community">
+      <a href="#contact">Contact</a>
       <a href="wiki/wiki-home.html">Wiki</a>
       <a href="https://discord.gg/NbjPpcG3Cb">Discord</a>
       <a href="https://ko-fi.com/agilen">Support on Ko-fi</a>
@@ -132,6 +155,7 @@
   </div>
 </footer>
 <script src="site-routing.js" data-page="home"></script>
+<script src="js/contact.js"></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"916dd54f90ce420c8a7bb0533fc3e6aa"}'></script>
 </body>
 </html>
